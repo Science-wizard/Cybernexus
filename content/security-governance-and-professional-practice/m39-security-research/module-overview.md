@@ -1,0 +1,241 @@
+# Module 39: Security Research
+
+Security research done right: methodology, CVE/CVSS/CWE, advisories, patch analysis, reproducible experiments and ethics.
+
+Level: Architect · Difficulty: Advanced · ~2784 min
+
+Prerequisite: Module 38
+
+## Objectives
+- Explain the core ideas of Security Research
+- Apply the module practical in a safe lab
+- Pass the mastery checkpoint (≥80%)
+
+## Topics
+- Security research methodology
+- Vulnerability research
+- Responsible disclosure
+- CVE
+- CVSS
+- CWE
+- Security advisories
+- Vulnerability databases
+- Patch analysis
+- Academic security research
+- Technical paper reading
+- Reproducible experiments
+- Security research ethics
+- What it is
+- Why it exists
+- What problem it solves
+- Where it fits into cybersecurity
+- Packet transmission
+- DNS resolution
+- TCP handshake
+- TLS handshake
+- IP subnetting
+- Firewall rules
+- Password hashing
+- Encryption and decryption
+- Authentication flows
+- Access control
+- SQL injection prevention
+- XSS prevention
+- Log analysis
+- File integrity verification
+- Network traffic inspection
+- Incident response
+- Threat modeling
+- Source IP
+- Destination IP
+- Ports
+- Protocols
+- Packet headers
+- Network layers
+- Plaintext
+- Encryption
+- Ciphertext
+- Decryption
+- Key exchange
+- Digital signatures
+- CPU
+- RAM
+- Processes
+- Threads
+- Kernel
+- System calls
+- Storage
+- User dashboard
+- Course progress
+- Module completion
+- Lesson completion
+- Quiz scores
+- Laboratory scores
+- Mastery levels
+- Learning streaks
+- Achievement badges
+- Bookmarks
+- Notes
+- Revision system
+- Personalized recommendations
+- Beginner questions
+- Intermediate questions
+- Advanced questions
+- Scenario-based questions
+- Multiple choice
+- True or false
+- Fill in the blanks
+- Match concepts
+- Identify vulnerabilities
+- Analyze logs
+- Interpret network packets
+- Design security controls
+- Case-study questions
+- Introduced
+- Developing
+- Competent
+- Proficient
+- Advanced
+- Expert
+- WannaCry
+- NotPetya
+- SolarWinds
+- Equifax
+- Target
+- Colonial Pipeline
+- Stuxnet
+- Heartbleed
+- Log4Shell
+- MOVEit
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide Icons
+- Python
+- FastAPI
+- REST APIs
+- PostgreSQL
+- Prisma or SQLAlchemy
+- Secure authentication system
+- Role-based access control
+- Session management
+- Mermaid
+- D3.js
+- React Flow
+- SVG animations
+- Three.js where appropriate
+- Isolated execution environments
+- Strict resource limits
+- Network isolation
+- Temporary filesystems
+- Timeouts
+- No privileged container access
+- Docker
+- CI/CD
+- Secure environment configuration
+- Automated testing
+- Dependency scanning
+- HTTPS
+- Security headers
+- Deep black backgrounds
+- Dark charcoal surfaces
+- Subtle cyan accents
+- Electric blue highlights
+- Emerald success indicators
+- Restrained gradients
+- Glass-like panels
+- Subtle glowing borders
+- Smooth transitions
+- Sophisticated typography
+- High-quality technical illustrations
+- Intelligent
+- Technical
+- Premium
+- Immersive
+- Minimal
+- Professional
+- Start Learning
+- Explore Curriculum
+- Learning progression
+- Featured learning paths
+- Curriculum overview
+- Interactive laboratory previews
+- Security concepts
+- Case studies
+- Learning statistics
+- Be accurate
+- Be detailed
+- Define technical terminology
+- Include examples
+- Include diagrams where useful
+- Identify misconceptions
+- Connect to related topics
+- Include exercises
+- Cite reliable technical references
+- NIST publications
+- OWASP documentation
+- MITRE ATT&CK
+- RFC documents
+- Linux documentation
+- Official cloud documentation
+- Academic research papers
+- Original security advisories
+- Official project documentation
+- Initialize project
+- Configure frontend
+- Configure backend
+- Establish design system
+- Build navigation
+- Build homepage
+- Establish curriculum data architecture
+- Create responsive layouts
+- Build module pages
+- Build lesson pages
+- Implement lesson navigation
+- Implement prerequisites
+- Implement learning progression
+- Implement bookmarks
+- Implement notes
+- Cryptography
+- Web security
+- Ethical hacking
+- Network security
+- System security
+- Malware analysis
+- Digital forensics
+- Cloud security
+- Network simulations
+- Cryptography demonstrations
+- Packet inspection exercises
+- Firewall simulations
+- Authentication demonstrations
+- Secure coding exercises
+- Quizzes
+- Progress tracking
+- Achievement system
+- Accessibility testing
+- Responsive testing
+- Performance optimization
+- Automated tests
+- Backend security review
+- Dependency auditing
+- Deployment hardening
+- What is this?
+- Why does it exist?
+- How does it work?
+- What happens internally?
+- What happens if it fails?
+- How is it secured?
+- Where is it used professionally?
+- A complex network architecture
+- A cryptographic protocol
+- An operating system kernel
+- An enterprise cloud infrastructure
+- A suspicious executable
+- A security incident
+- A vulnerable application
+
+## Practical
+Research converts curiosity into public knowledge responsibly: reproduce, verify impact, disclose, document — in that order.
